@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241243"/>
+      <stop offset="100%" stop-color="#0B2B3A"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  <circle cx="150" cy="118" r="52" fill="url(#fig)" opacity=".92"/>
+  <path d="M40 300c0-62 49-104 110-104s110 42 110 104z" fill="url(#fig)" opacity=".92"/>
+  <text x="150" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#07060B" opacity=".55">SUA FOTO AQUI</text>
+</svg>

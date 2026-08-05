@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Valores de partida. O <body> sobrescreve com o tema salvo no admin. */
+  :root {
+    --c-ink: 7 6 11;
+    --c-surface: 15 13 23;
+    --c-purple: 168 85 247;
+    --c-cyan: 34 211 238;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-ink font-body text-white antialiased;
+  }
+
+  ::selection {
+    @apply bg-neon-purple/40 text-white;
+  }
+}
+
+@layer components {
+  /* Brilho ambiente do topo da landing (não aplicado no /admin). */
+  .ambient-glow::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(60% 40% at 15% 0%, rgb(var(--c-purple) / 0.18), transparent 70%),
+      radial-gradient(50% 35% at 85% 10%, rgb(var(--c-cyan) / 0.14), transparent 70%);
+    z-index: 0;
+  }
+}
