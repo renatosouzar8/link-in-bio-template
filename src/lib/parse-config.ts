@@ -116,7 +116,7 @@ export function parseConfig(input: unknown): SiteConfig {
       cyan: hex(theme.cyan, d.theme.cyan),
     },
     header: {
-      showGrid: bool(header.showGrid, d.header.showGrid),
+      showPattern: bool(header.showPattern, d.header.showPattern),
       overlayOpacity: num(header.overlayOpacity, d.header.overlayOpacity, 0, 90),
       showAvatarRing: bool(header.showAvatarRing, d.header.showAvatarRing),
     },

@@ -1,4 +1,5 @@
 import { Bebas_Neue, Inter } from 'next/font/google';
+import { DEFAULT_CONFIG } from '@/config/site.config';
 import './globals.css';
 
 const display = Bebas_Neue({
@@ -20,7 +21,9 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#07060B',
+  // Derivado do tema em vez de hex solto: trocar a paleta no site.config.ts
+  // já ajusta a cor da barra do navegador no mobile, sem sincronizar na mão.
+  themeColor: DEFAULT_CONFIG.theme.ink,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

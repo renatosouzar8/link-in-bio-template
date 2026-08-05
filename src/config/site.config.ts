@@ -63,7 +63,9 @@ export type SiteConfig = {
     cyan: string;
   };
   header: {
-    showGrid: boolean;
+    /** Liga a textura sobreposta ao topo. O DESENHO dela é decisão da pele
+     *  (grade, losangos, ondas) — por isso o nome é genérico. */
+    showPattern: boolean;
     overlayOpacity: number;
     showAvatarRing: boolean;
   };
@@ -101,7 +103,7 @@ export const DEFAULT_CONFIG: SiteConfig = {
   },
 
   header: {
-    showGrid: true,
+    showPattern: true,
     overlayOpacity: 55,
     showAvatarRing: true,
   },

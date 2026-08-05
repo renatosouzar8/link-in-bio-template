@@ -90,7 +90,11 @@ try {
     Test-Check 'botão com URL aparece' ($landing.Content -match 'exemplo\.com/ativo')
     Test-Check 'botão sem URL fica oculto' ($landing.Content -notmatch 'BOTAO OCULTO')
     Test-Check 'href javascript: é descartado' ($landing.Content -notmatch 'javascript:alert')
-    Test-Check 'campo ausente cai no default' ($landing.Content -match 'Parceiro oficial')
+    # A fixture omite `footer` de propósito. Se o fallback funcionar, o Footer
+    # renderiza com o valor do DEFAULT_CONFIG; se falhar, ele devolve null e não
+    # existe <footer> no HTML. Asserção estrutural — o TEXTO do rodapé é pele e
+    # muda a cada cliente, então não serve de âncora.
+    Test-Check 'campo ausente cai no default' ($landing.Content -match '<footer')
 
     Write-Host "`nAutenticação do painel" -ForegroundColor Cyan
     $ErrorActionPreference = 'SilentlyContinue'

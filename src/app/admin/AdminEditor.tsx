@@ -200,9 +200,9 @@ export function AdminEditor({ initialConfig }: { initialConfig: SiteConfig }) {
               onChange={(v) => patch('header', { ...config.header, overlayOpacity: v })}
             />
             <Toggle
-              label="Mostrar grade sobre o topo"
-              checked={config.header.showGrid}
-              onChange={(v) => patch('header', { ...config.header, showGrid: v })}
+              label="Mostrar textura sobre o topo"
+              checked={config.header.showPattern}
+              onChange={(v) => patch('header', { ...config.header, showPattern: v })}
             />
             <Toggle
               label="Anel gradiente no avatar"

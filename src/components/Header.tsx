@@ -22,7 +22,7 @@ export function Header({ config, preview = false }: { config: SiteConfig; previe
         style={{ opacity: config.header.overlayOpacity / 55 }}
       />
 
-      {config.header.showGrid && (
+      {config.header.showPattern && (
         <div
           className="absolute inset-0 opacity-[0.18]"
           style={{
